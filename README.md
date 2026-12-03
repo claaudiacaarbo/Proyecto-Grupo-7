@@ -1,6 +1,6 @@
 # My Travel Plan · Grupo 7
 
-Proyecto de Adquisición y Transmisión de Datos del Grado en Ciencia de Datos. Queremos desarrollar una página web que ayude a planificar viajes reuniendo transporte, alojamiento, meteorología, gastronomía, puntos de interés, mapas y una estimación de costes.
+Planificador de viajes del Grupo 7 para la asignatura de Adquisición y Transmisión de Datos del Grado en Ciencia de Datos. Reúne información de transporte, alojamiento, meteorología, gastronomía y puntos de interés para preparar un viaje con un mapa interactivo y una estimación de costes.
 
 ## Entregable 1
 
@@ -26,6 +26,16 @@ Se necesita Python 3.11 o superior, Microsoft Edge y conexión a internet. Abre 
 - **macOS y Linux.** Abre una terminal en esa carpeta y ejecuta `python3 -X utf8 programa/iniciar.py`.
 
 El lanzador instala las dependencias la primera vez. Sigue las preguntas de la terminal y, cuando aparezca la ubicación de `mapa_ruta.html`, abre ese archivo con el navegador. Los filtros y los formatos de entrada se explican en las [instrucciones de uso](entregable_3/My%20Travel%20Plan/INSTRUCCIONES.txt).
+
+## Entregable 4
+
+El [ZIP del Entregable IV](entregable_4/My%20Travel%20Plan%20-%20TCP.zip) contiene el planificador y los programas para ejecutarlo en modo cliente-servidor mediante TCP. El cliente recoge los datos del viaje y los envía al servidor, que ejecuta el planificador y devuelve el resumen. El cliente muestra también el enlace al mapa interactivo con la ruta.
+
+### Cómo probar la versión TCP
+
+1. Descarga y descomprime el ZIP. Abre `LEEME.txt` dentro de la carpeta extraída y sigue las instrucciones de instalación para tu sistema. Necesitas Python 3.11 o posterior, conexión a internet y Microsoft Edge para las búsquedas de reservas.
+2. Arranca `Servidor/Servidor.py` en una terminal. Cuando aparezca «Servidor preparado en el puerto 12000», déjala abierta.
+3. En una segunda terminal, ejecuta `Servidor/Cliente.py` y completa el formulario. El cliente se conecta a `127.0.0.1:12000` en el mismo ordenador. Abre el enlace que aparece al final de la sección de rutas mientras el servidor siga en marcha.
 
 ## Organización
 
@@ -59,6 +69,6 @@ entregable_3/
                 tiempo.py
                 rutas.py
                 wikivoyage.py
+entregable_4/
+    My Travel Plan - TCP.zip
 ```
-
-Las próximas entregas se añadirán en sus propias carpetas cuando haya archivos que incorporar.
