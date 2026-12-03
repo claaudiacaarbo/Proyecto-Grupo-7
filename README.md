@@ -71,27 +71,21 @@ entregable_3/
                 wikivoyage.py
 entregable_4/
     My Travel Plan - TCP.zip
-```
-
-### Contenido del ZIP del Entregable IV
-
-```text
-My Travel Plan - TCP/
-    INSTRUCCIONES.txt
-    Servidor/
-        Cliente.py
-        Servidor.py
-    Código My Travel Plan/
-        My Travel Plan/
-            INSTRUCCIONES.txt
-            iniciar_planificador.bat
-            programa/
-                iniciar.py
-                planificador.py
-                requirements.txt
-                modulos/
-                    reservas.py
-                    rutas.py
-                    tiempo.py
-                    wikivoyage.py
+        INSTRUCCIONES.txt
+        Servidor/
+            Cliente.py
+            Servidor.py
+        Código My Travel Plan/
+            My Travel Plan/
+                INSTRUCCIONES.txt
+                iniciar_planificador.bat
+                programa/
+                    iniciar.py
+                    planificador.py
+                    requirements.txt
+                    modulos/
+                        reservas.py
+                        rutas.py
+                        tiempo.py
+                        wikivoyage.py
 ```
