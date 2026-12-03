@@ -33,7 +33,7 @@ El [ZIP del Entregable IV](entregable_4/My%20Travel%20Plan%20-%20TCP.zip) contie
 
 ### Cómo probar la versión TCP
 
-1. Descarga y descomprime el ZIP. Abre `LEEME.txt` dentro de la carpeta extraída y sigue las instrucciones de instalación para tu sistema. Necesitas Python 3.11 o posterior, conexión a internet y Microsoft Edge para las búsquedas de reservas.
+1. Descarga y descomprime el ZIP. Abre `INSTRUCCIONES.txt` dentro de la carpeta extraída y sigue las instrucciones de instalación para tu sistema. Necesitas Python 3.11 o posterior, conexión a internet y Microsoft Edge para las búsquedas de reservas.
 2. Arranca `Servidor/Servidor.py` en una terminal. Cuando aparezca «Servidor preparado en el puerto 12000», déjala abierta.
 3. En una segunda terminal, ejecuta `Servidor/Cliente.py` y completa el formulario. El cliente se conecta a `127.0.0.1:12000` en el mismo ordenador. Abre el enlace que aparece al final de la sección de rutas mientras el servidor siga en marcha.
 
