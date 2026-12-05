@@ -1,0 +1,54 @@
+MY TRAVEL PLAN · GRUPO 7
+Prueba cliente-servidor TCP
+
+Requisitos
+Python 3.11 o posterior, conexión a internet y Microsoft Edge para las
+búsquedas de reservas. El cliente y el servidor se ejecutan en el mismo
+ordenador y usan la dirección 127.0.0.1 y el puerto 12000.
+
+Abra una terminal en «entregable_4/My Travel Plan - TCP», dentro de su copia del repositorio.
+En VS Code, puede abrir esa carpeta y elegir Terminal > Nueva terminal.
+
+WINDOWS (PowerShell)
+
+En la primera terminal, ejecute estas líneas desde la carpeta de la entrega.
+Las dos primeras solo se necesitan la primera vez.
+
+    py -m venv .venv
+    .\.venv\Scripts\python.exe -m pip install -r "Código My Travel Plan/My Travel Plan/programa/requirements.txt"
+    .\.venv\Scripts\python.exe -X utf8 Servidor/Servidor.py
+
+Cuando aparezca «Servidor preparado en el puerto 12000», deje esa terminal
+abierta. Abra otra terminal en la misma carpeta y ejecute:
+
+    .\.venv\Scripts\python.exe -X utf8 Servidor/Cliente.py
+
+MACOS Y LINUX
+
+En la primera terminal, ejecute estas líneas desde la carpeta de la entrega.
+Las dos primeras solo se necesitan la primera vez.
+
+    python3 -m venv .venv
+    .venv/bin/python -m pip install -r "Código My Travel Plan/My Travel Plan/programa/requirements.txt"
+    .venv/bin/python -X utf8 Servidor/Servidor.py
+
+Cuando aparezca «Servidor preparado en el puerto 12000», deje esa terminal
+abierta. Abra otra terminal en la misma carpeta y ejecute:
+
+    .venv/bin/python -X utf8 Servidor/Cliente.py
+
+RESULTADO
+
+Rellene el formulario en la terminal del cliente. Use fechas futuras en
+formato DD/MM/AAAA y pulse Intro para omitir los filtros opcionales.
+El resumen aparece en esa misma terminal cuando terminan las consultas.
+La sección RUTAS muestra las paradas, kilómetros y minutos por tramo. Si
+el servicio de rutas falla, muestra la distancia en línea recta y deja
+el tiempo a pie como no disponible. Los precios dependen de que cada
+proveedor devuelva una cotización.
+
+Para ver el mapa interactivo, abra el enlace que aparece en la terminal
+del cliente al final de RUTAS. En VS Code puede pulsar Ctrl+clic (Windows)
+o Cmd+clic (Mac), o copiar el enlace al navegador.
+El mapa también se puede abrir desde mapa_ruta.html mientras el servidor
+TCP esté abierto. Servidor.py arranca el acceso al mapa automáticamente.
