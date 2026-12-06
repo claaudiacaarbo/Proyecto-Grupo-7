@@ -31,11 +31,12 @@ datos = {
     "pais_destino": pedir_texto("País de destino: "),
 }
 
-ida = pedir_fecha("Fecha de ida", date.today(), "La ida debe ser hoy o después.")  #Uso de IA
-vuelta = pedir_fecha("Fecha de vuelta", ida, "La vuelta no puede ser anterior a la ida.")  #Uso de IA
-datos["fecha_ida"] = ida.isoformat()  #Uso de IA
-datos["fecha_vuelta"] = vuelta.isoformat()  #Uso de IA
-
+# Inicio de uso de IA
+ida = pedir_fecha("Fecha de ida", date.today(), "La ida debe ser hoy o después.")
+vuelta = pedir_fecha("Fecha de vuelta", ida, "La vuelta no puede ser anterior a la ida.")
+datos["fecha_ida"] = ida.isoformat()
+datos["fecha_vuelta"] = vuelta.isoformat()
+# Fin de uso de IA
 viajeros = pedir_entero_positivo(
     "Número de viajeros: ", "Introduce un número entero mayor que cero."
 )
@@ -52,7 +53,6 @@ datos["habitaciones"] = pedir_entero_opcional(
 )
 datos["desayuno"] = pedir_si_opcional("¿Exigir desayuno incluido? (s o Intro): ")
 datos["parking"] = pedir_si_opcional("¿Exigir parking gratuito? (s o Intro): ")
-
 datos["presupuesto"] = str(pedir_presupuesto())  #Uso de IA
 datos["alquilar_coche"] = pedir_alquiler()
 datos["edad_conductor"] = None
