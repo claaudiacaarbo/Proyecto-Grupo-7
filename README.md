@@ -77,6 +77,7 @@ entregable_4/
             Cliente.py
             Servidor.py
         Código My Travel Plan/
+            README.md
             My Travel Plan/
                 INSTRUCCIONES.txt
                 iniciar_planificador.bat
