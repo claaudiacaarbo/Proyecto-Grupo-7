@@ -39,10 +39,12 @@ serverSocket = socket(AF_INET, SOCK_STREAM)
 serverSocket.bind(("127.0.0.1", serverPort))
 serverSocket.listen()
 
+# Comienzo de uso de IA
 # El mapa se sirve por HTTP local mientras se ejecuta el servidor TCP.
 servidor_mapa = ThreadingHTTPServer(("127.0.0.1", 0), ServidorMapa)
 Thread(target=servidor_mapa.serve_forever, daemon=True).start()
 url_mapa = f"http://127.0.0.1:{servidor_mapa.server_port}/mapa_ruta.html"
+# Fin de uso de IA
 
 print("Servidor preparado en el puerto", serverPort)
 
