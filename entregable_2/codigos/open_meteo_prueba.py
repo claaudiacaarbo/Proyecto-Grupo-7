@@ -37,11 +37,14 @@ parametros_2 = {"name": ciudad, "count": 10, "language": "es"} # Hay ciudades co
 g = requests.get(url_2, params = parametros_2).json()
  
 # g["results"] es una lista de lugares encontrados. Cada uno es un diccionario con latitude, longitude, name, country, country_code, etc.
+
+# INICIO BLOQUE GENERADO CON IA
 lugar = None
 for resultado in g["results"]:
     if resultado["country"].lower() == pais.lower():  # Comparamos el país del resultado con el que ha escrito el usuario (en minúsculas para que "Italia" e "italia" valgan igual)
         lugar = resultado
         break  # Nos quedamos con el primero que coincida, que es el más relevante
+# FIN BLOQUE GENERADO CON IA
  
 lat = lugar["latitude"] # sacamos el valor de la latitud del diccionario lugar creado arriba
 lon = lugar["longitude"]
