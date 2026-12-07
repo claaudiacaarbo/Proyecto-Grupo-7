@@ -29,15 +29,9 @@ El lanzador instala las dependencias la primera vez. Sigue las preguntas de la t
 
 ## Entregable 4
 
-Consulta el [informe de la cuarta entrega (PDF)](entregable_4/Entregable4_Grupo7.pdf).
+En esta entrega, el cliente te pide los datos del viaje y el servidor prepara el resumen. Los dos se ejecutan en el mismo ordenador.
 
-La [carpeta del Entregable IV](entregable_4/) contiene el planificador y los programas para ejecutarlo en modo cliente-servidor mediante TCP. El cliente recoge los datos del viaje y los envía al servidor, que ejecuta el planificador y devuelve el resumen. El cliente muestra también el enlace al mapa interactivo con la ruta.
-
-### Cómo probar la versión TCP
-
-1. Abre `entregable_4/My Travel Plan - TCP` en tu copia del repositorio y sigue los pasos de instalación de [`INSTRUCCIONES.txt`](entregable_4/My%20Travel%20Plan%20-%20TCP/INSTRUCCIONES.txt). Necesitas Python 3.11 o posterior, conexión a internet y Microsoft Edge para las búsquedas de reservas.
-2. Arranca `Servidor/Servidor.py` en una terminal. Cuando aparezca «Servidor preparado en el puerto 12000», déjala abierta.
-3. En una segunda terminal, ejecuta `Servidor/Cliente.py` y completa el formulario. El cliente se conecta a `127.0.0.1:12000` en el mismo ordenador. Si se genera el mapa, abre el enlace que aparece al final de la sección de rutas mientras el servidor siga en marcha.
+Sigue las [instrucciones para probarlo](entregable_4/My%20Travel%20Plan%20-%20TCP/INSTRUCCIONES.txt) y consulta el [informe del grupo (PDF)](entregable_4/Entregable4_Grupo7.pdf).
 
 ## Organización
 

@@ -1,59 +1,45 @@
-MY TRAVEL PLAN · GRUPO 7
-Prueba cliente-servidor TCP
+My Travel Plan · Entregable 4
 
-Requisitos
-Python 3.11 o posterior, conexión a internet y Microsoft Edge para las
-búsquedas de reservas. El cliente y el servidor se ejecutan en el mismo
-ordenador y usan la dirección 127.0.0.1 y el puerto 12000. Antes de crear
-el entorno virtual, compruebe la versión con «py --version» en Windows
-o «python3 --version» en macOS y Linux.
+Necesitas Python 3.11 o posterior, internet y Microsoft Edge para buscar
+reservas. Abre dos terminales en «entregable_4/My Travel Plan - TCP».
+El cliente y el servidor se ejecutan en el mismo ordenador.
 
-Abra una terminal en «entregable_4/My Travel Plan - TCP», dentro de su copia del repositorio.
-En VS Code, puede abrir esa carpeta y elegir Terminal > Nueva terminal.
+Windows (PowerShell)
 
-WINDOWS (PowerShell)
-
-En la primera terminal, ejecute estas líneas desde la carpeta de la entrega.
-Las dos primeras solo se necesitan la primera vez.
+En la primera terminal, ejecuta estas líneas. Las dos primeras solo
+hacen falta la primera vez.
 
     py -m venv .venv
     .\.venv\Scripts\python.exe -m pip install -r "Código My Travel Plan/My Travel Plan/programa/requirements.txt"
     .\.venv\Scripts\python.exe -X utf8 Servidor/Servidor.py
 
-Cuando aparezca «Servidor preparado en el puerto 12000», deje esa terminal
-abierta. Abra otra terminal en la misma carpeta y ejecute:
+Cuando veas «Servidor preparado en el puerto 12000», deja esa terminal
+abierta y ejecuta esta línea en la segunda.
 
     .\.venv\Scripts\python.exe -X utf8 Servidor/Cliente.py
 
-MACOS Y LINUX
+macOS y Linux
 
-En la primera terminal, ejecute estas líneas desde la carpeta de la entrega.
-Las dos primeras solo se necesitan la primera vez.
+En la primera terminal, ejecuta estas líneas. Las dos primeras solo
+hacen falta la primera vez.
 
     python3 -m venv .venv
     .venv/bin/python -m pip install -r "Código My Travel Plan/My Travel Plan/programa/requirements.txt"
     .venv/bin/python -X utf8 Servidor/Servidor.py
 
-Cuando aparezca «Servidor preparado en el puerto 12000», deje esa terminal
-abierta. Abra otra terminal en la misma carpeta y ejecute:
+Cuando veas «Servidor preparado en el puerto 12000», deja esa terminal
+abierta y ejecuta esta línea en la segunda.
 
     .venv/bin/python -X utf8 Servidor/Cliente.py
 
-RESULTADO
+Cómo ver el resultado
 
-Rellene el formulario en la terminal del cliente. Use DD/MM/AAAA o
-AAAA-MM-DD. La ida puede ser hoy o más adelante y la vuelta puede ser
-el mismo día que la ida o posterior. Pulse Intro para omitir los filtros
-opcionales. El resumen aparece en esa misma terminal cuando terminan
-las consultas.
+Rellena el formulario del cliente. Puedes escribir las fechas como
+DD/MM/AAAA o AAAA-MM-DD. La ida puede ser hoy o más adelante. La vuelta
+puede ser el mismo día que la ida o después. Pulsa Intro para saltarte
+los filtros opcionales.
 
-Con dos o más paradas, la sección RUTAS muestra kilómetros y minutos
-por tramo si el servicio de rutas responde. Si falla, muestra la
-distancia total en línea recta y deja el tiempo a pie como no disponible.
-Los precios dependen de que cada proveedor devuelva una cotización.
-
-Si se genera el mapa, la terminal del cliente muestra un enlace local
-al final de RUTAS. Ábralo en el navegador mientras el servidor siga
-en marcha. También puede abrir «mapa_ruta.html» desde la carpeta
-«Código My Travel Plan/My Travel Plan/programa/modulos». En modo TCP,
-ese archivo redirige al mismo enlace local.
+El resumen sale en la terminal del cliente. Si aparece el enlace «Mapa
+interactivo», ábrelo en el navegador y deja el servidor en marcha.
+Si no se puede calcular la ruta a pie y hay al menos dos paradas,
+verás la distancia en línea recta.
