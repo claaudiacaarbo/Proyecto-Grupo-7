@@ -27,7 +27,7 @@ OSRM = {
     "a pie": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/",
 }
 
-
+# INICIO BLOQUE GENERADO CON IA
 def geocodificar(nombre):
     """Nombre de lugar -> (lat, lon) con Nominatim."""
     r = requests.get(
@@ -57,6 +57,7 @@ def ruta(puntos, modo):
     if datos.get("code") != "Ok":
         raise RuntimeError(f"OSRM respondió: {datos.get('code')} {datos.get('message', '')}")
     return datos["routes"][0]
+# FIN BLOQUE GENERADO CON IA
 
 
 def main():
