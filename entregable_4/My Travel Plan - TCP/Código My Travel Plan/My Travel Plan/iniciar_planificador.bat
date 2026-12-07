@@ -5,7 +5,7 @@ where py >nul 2>nul
 if errorlevel 1 set "comando_planificador=python"
 where %comando_planificador% >nul 2>nul
 if errorlevel 1 (
-    echo Instala Python 3.10 o posterior desde https://www.python.org/downloads/
+    echo Instala Python 3.11 o posterior desde https://www.python.org/downloads/
     pause
     exit /b 1
 )

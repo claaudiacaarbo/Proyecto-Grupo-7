@@ -8,8 +8,8 @@ from subprocess import CalledProcessError, run
 
 
 def main():
-    if sys.version_info < (3, 10):
-        print("Necesitas Python 3.10 o posterior.")
+    if sys.version_info < (3, 11):
+        print("Necesitas Python 3.11 o posterior.")
         return 1
 
     carpeta = Path(__file__).resolve().parent

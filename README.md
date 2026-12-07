@@ -37,7 +37,7 @@ La [carpeta del Entregable IV](entregable_4/) contiene el planificador y los pro
 
 1. Abre `entregable_4/My Travel Plan - TCP` en tu copia del repositorio y sigue los pasos de instalación de [`INSTRUCCIONES.txt`](entregable_4/My%20Travel%20Plan%20-%20TCP/INSTRUCCIONES.txt). Necesitas Python 3.11 o posterior, conexión a internet y Microsoft Edge para las búsquedas de reservas.
 2. Arranca `Servidor/Servidor.py` en una terminal. Cuando aparezca «Servidor preparado en el puerto 12000», déjala abierta.
-3. En una segunda terminal, ejecuta `Servidor/Cliente.py` y completa el formulario. El cliente se conecta a `127.0.0.1:12000` en el mismo ordenador. Abre el enlace que aparece al final de la sección de rutas mientras el servidor siga en marcha.
+3. En una segunda terminal, ejecuta `Servidor/Cliente.py` y completa el formulario. El cliente se conecta a `127.0.0.1:12000` en el mismo ordenador. Si se genera el mapa, abre el enlace que aparece al final de la sección de rutas mientras el servidor siga en marcha.
 
 ## Organización
 

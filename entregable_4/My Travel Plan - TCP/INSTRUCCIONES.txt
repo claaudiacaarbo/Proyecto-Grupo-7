@@ -4,7 +4,9 @@ Prueba cliente-servidor TCP
 Requisitos
 Python 3.11 o posterior, conexión a internet y Microsoft Edge para las
 búsquedas de reservas. El cliente y el servidor se ejecutan en el mismo
-ordenador y usan la dirección 127.0.0.1 y el puerto 12000.
+ordenador y usan la dirección 127.0.0.1 y el puerto 12000. Antes de crear
+el entorno virtual, compruebe la versión con «py --version» en Windows
+o «python3 --version» en macOS y Linux.
 
 Abra una terminal en «entregable_4/My Travel Plan - TCP», dentro de su copia del repositorio.
 En VS Code, puede abrir esa carpeta y elegir Terminal > Nueva terminal.
@@ -39,16 +41,19 @@ abierta. Abra otra terminal en la misma carpeta y ejecute:
 
 RESULTADO
 
-Rellene el formulario en la terminal del cliente. Use fechas futuras en
-formato DD/MM/AAAA y pulse Intro para omitir los filtros opcionales.
-El resumen aparece en esa misma terminal cuando terminan las consultas.
-La sección RUTAS muestra las paradas, kilómetros y minutos por tramo. Si
-el servicio de rutas falla, muestra la distancia en línea recta y deja
-el tiempo a pie como no disponible. Los precios dependen de que cada
-proveedor devuelva una cotización.
+Rellene el formulario en la terminal del cliente. Use DD/MM/AAAA o
+AAAA-MM-DD. La ida puede ser hoy o más adelante y la vuelta puede ser
+el mismo día que la ida o posterior. Pulse Intro para omitir los filtros
+opcionales. El resumen aparece en esa misma terminal cuando terminan
+las consultas.
 
-Para ver el mapa interactivo, abra el enlace que aparece en la terminal
-del cliente al final de RUTAS. En VS Code puede pulsar Ctrl+clic (Windows)
-o Cmd+clic (Mac), o copiar el enlace al navegador.
-El mapa también se puede abrir desde mapa_ruta.html mientras el servidor
-TCP esté abierto. Servidor.py arranca el acceso al mapa automáticamente.
+Con dos o más paradas, la sección RUTAS muestra kilómetros y minutos
+por tramo si el servicio de rutas responde. Si falla, muestra la
+distancia total en línea recta y deja el tiempo a pie como no disponible.
+Los precios dependen de que cada proveedor devuelva una cotización.
+
+Si se genera el mapa, la terminal del cliente muestra un enlace local
+al final de RUTAS. Ábralo en el navegador mientras el servidor siga
+en marcha. También puede abrir «mapa_ruta.html» desde la carpeta
+«Código My Travel Plan/My Travel Plan/programa/modulos». En modo TCP,
+ese archivo redirige al mismo enlace local.
