@@ -90,7 +90,7 @@ SEPARADORES_TARIFA = re.compile(
 NEGACION_GRATUIDAD = re.compile(r"\b(?:no|not)(?:\s+(?:es|son|será|is|are))?\s+$", re.IGNORECASE)
 
 
-# INICIO DEL BLOQUE CON APOYO DE IA (OpenAI Codex, GPT-6, apartado 4.3)
+# INICIO BLOQUE GENERADO CON IA
 def convertir_importe(numero):
     numero = "".join(numero.split())
     # Una o dos cifras tras el separador indican decimales.
@@ -106,7 +106,7 @@ def identificar_moneda(marcas):
         if MONEDAS[marca] is not None:
             return MONEDAS[marca]
     return None
-# FIN DEL BLOQUE CON APOYO DE IA
+# FIN BLOQUE GENERADO CON IA
 
 
 def extraer_tarifas(precio):

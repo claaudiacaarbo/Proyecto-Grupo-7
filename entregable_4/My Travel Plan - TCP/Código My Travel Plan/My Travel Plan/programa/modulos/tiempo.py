@@ -5,7 +5,7 @@ from datetime import datetime, date
 
 TIMEOUT = 10
 
-
+# INICIO BLOQUE GENERADO CON IA
 def _parsear_fecha(valor):
     if isinstance(valor, date):
         return valor
@@ -15,6 +15,7 @@ def _parsear_fecha(valor):
         except ValueError:
             pass
     raise ValueError(f"Formato de fecha no válido: {valor}")
+# FIN BLOQUE GENERADO CON IA
 
 
 def _un_anyo_antes(f):
@@ -43,6 +44,7 @@ def obtener_tiempo(ciudad_destino, pais_destino, fecha_ida, fecha_vuelta):
         r.raise_for_status()
         resultados = r.json().get("results", [])
 
+        # INICIO BLOQUE GENERADO CON IA
         lugar = next(
             (x for x in resultados
              if x.get("country", "").lower() == pais_destino.lower()),
@@ -50,6 +52,7 @@ def obtener_tiempo(ciudad_destino, pais_destino, fecha_ida, fecha_vuelta):
         )
         if lugar is None:
             raise ValueError("No se ha encontrado la ciudad en el país indicado.")
+        # FIN BLOQUE GENERADO CON IA
 
         # 2. Elegir API
         hoy = date.today()
