@@ -29,6 +29,8 @@ El lanzador instala las dependencias la primera vez. Sigue las preguntas de la t
 
 ## Entregable 4
 
+Consulta el [informe de la cuarta entrega (PDF)](entregable_4/Entregable4_Grupo7.pdf).
+
 La [carpeta del Entregable IV](entregable_4/) contiene el planificador y los programas para ejecutarlo en modo cliente-servidor mediante TCP. El cliente recoge los datos del viaje y los envía al servidor, que ejecuta el planificador y devuelve el resumen. El cliente muestra también el enlace al mapa interactivo con la ruta.
 
 ### Cómo probar la versión TCP
@@ -70,6 +72,7 @@ entregable_3/
                 rutas.py
                 wikivoyage.py
 entregable_4/
+    Entregable4_Grupo7.pdf
     README.md
     My Travel Plan - TCP/
         INSTRUCCIONES.txt
