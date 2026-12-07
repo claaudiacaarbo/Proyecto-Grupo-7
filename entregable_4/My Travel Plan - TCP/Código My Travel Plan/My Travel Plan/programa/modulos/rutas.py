@@ -86,6 +86,7 @@ def limpiar_direccion(direccion, ciudad):
 
 # 3. OBTENER LOS LUGARES DEL MÓDULO DE WIKIVOYAGE
 
+# INICIO BLOQUE GENERADO CON IA
 def leer_lugares_wikivoyage(ciudad_destino, pais_destino, tipos=("Punto de interés",)):
     """
     Devuelve una lista de diccionarios {'nombre', 'direccion', 'tipo'}.
@@ -269,6 +270,7 @@ def crear_mapa(puntos, ruta, archivo=ARCHIVO_MAPA, url_mapa=None):
         ))
     mapa.save(str(archivo))
     return archivo
+# FIN BLOQUE GENERADO CON IA
 
 
 # 8. FUNCIÓN PRINCIPAL DEL MÓDULO (la que llamará el programa común)
